@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 200" width="880" height="200" font-family="-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<rect width="880" height="200" fill="#ffffff"/>
+<text x="440" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2d3d">晚上各省份到哪个机房最快（省份个数）</text>
+<text x="96" y="77" text-anchor="end" font-size="16" font-weight="700" fill="#1f2d3d">电信</text>
+<rect x="110.0" y="60" width="546.2" height="26" fill="#2b6cb0"/>
+<text x="383.1" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">东京 22</text>
+<rect x="656.2" y="60" width="173.8" height="26" fill="#d97706"/>
+<text x="743.1" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">大阪 7</text>
+<text x="96" y="117" text-anchor="end" font-size="16" font-weight="700" fill="#1f2d3d">联通</text>
+<rect x="110.0" y="100" width="695.2" height="26" fill="#2b6cb0"/>
+<text x="457.6" y="118" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">东京 28</text>
+<rect x="805.2" y="100" width="24.8" height="26" fill="#d97706"/>
+<text x="817.6" y="118" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text>
+<text x="96" y="157" text-anchor="end" font-size="16" font-weight="700" fill="#1f2d3d">移动</text>
+<rect x="110.0" y="140" width="192.0" height="26" fill="#2b6cb0"/>
+<text x="206.0" y="158" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">东京 8</text>
+<rect x="302.0" y="140" width="48.0" height="26" fill="#d97706"/>
+<text x="326.0" y="158" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text>
+<rect x="350.0" y="140" width="480.0" height="26" fill="#1a7f37"/>
+<text x="590.0" y="158" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">新加坡 20</text>
+<text x="440" y="186" text-anchor="middle" font-size="13" fill="#8a94a3">2026 年 12 月晚上 8 点的 ITDOG 实测，只数三个机房都有结果的省份；每省 2–5 个测试点。</text></svg>

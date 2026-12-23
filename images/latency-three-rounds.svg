@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 490" width="880" height="490" font-family="-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<rect width="880" height="490" fill="#ffffff"/>
+<text x="440" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2d3d">东京、大阪、新加坡到大陆的平均延迟（三轮平均，毫秒）</text>
+<text x="30" y="74" font-size="16" font-weight="700" fill="#1f2d3d">电信</text>
+<text x="158" y="79" text-anchor="end" font-size="15" fill="#1f2d3d">东京</text>
+<rect x="170" y="63" width="225.6" height="24" rx="4" fill="#1a7f37"/>
+<text x="405.6" y="80" font-size="15" font-weight="700" fill="#1f2d3d">199</text>
+<text x="447.6" y="80" font-size="14" fill="#6b7280">早 181 · 上午 217 · 晚 200</text>
+<text x="158" y="113" text-anchor="end" font-size="15" fill="#1f2d3d">大阪</text>
+<rect x="170" y="97" width="257.6" height="24" rx="4" fill="#2b6cb0"/>
+<text x="437.6" y="114" font-size="15" font-weight="700" fill="#1f2d3d">228</text>
+<text x="479.6" y="114" font-size="14" fill="#6b7280">早 229 · 上午 228 · 晚 226</text>
+<text x="158" y="147" text-anchor="end" font-size="15" fill="#1f2d3d">新加坡</text>
+<rect x="170" y="131" width="401.7" height="24" rx="4" fill="#2b6cb0"/>
+<text x="581.7" y="148" font-size="15" font-weight="700" fill="#1f2d3d">355</text>
+<text x="623.7" y="148" font-size="14" fill="#6b7280">早 350 · 上午 362 · 晚 353</text>
+<text x="30" y="202" font-size="16" font-weight="700" fill="#1f2d3d">联通</text>
+<text x="158" y="207" text-anchor="end" font-size="15" fill="#1f2d3d">东京</text>
+<rect x="170" y="191" width="197.6" height="24" rx="4" fill="#1a7f37"/>
+<text x="377.6" y="208" font-size="15" font-weight="700" fill="#1f2d3d">175</text>
+<text x="419.6" y="208" font-size="14" fill="#6b7280">早 257 · 上午 130 · 晚 137</text>
+<text x="158" y="241" text-anchor="end" font-size="15" fill="#1f2d3d">大阪</text>
+<rect x="170" y="225" width="246.3" height="24" rx="4" fill="#2b6cb0"/>
+<text x="426.3" y="242" font-size="15" font-weight="700" fill="#1f2d3d">218</text>
+<text x="468.3" y="242" font-size="14" fill="#6b7280">早 214 · 上午 211 · 晚 228</text>
+<text x="158" y="275" text-anchor="end" font-size="15" fill="#1f2d3d">新加坡</text>
+<rect x="170" y="259" width="237.3" height="24" rx="4" fill="#2b6cb0"/>
+<text x="417.3" y="276" font-size="15" font-weight="700" fill="#1f2d3d">210</text>
+<text x="459.3" y="276" font-size="14" fill="#6b7280">早 200 · 上午 198 · 晚 231</text>
+<text x="30" y="330" font-size="16" font-weight="700" fill="#1f2d3d">移动</text>
+<text x="158" y="335" text-anchor="end" font-size="15" fill="#1f2d3d">东京</text>
+<rect x="170" y="319" width="236.9" height="24" rx="4" fill="#2b6cb0"/>
+<text x="416.9" y="336" font-size="15" font-weight="700" fill="#1f2d3d">209</text>
+<text x="458.9" y="336" font-size="14" fill="#6b7280">早 158 · 上午 259 · 晚 211</text>
+<text x="158" y="369" text-anchor="end" font-size="15" fill="#1f2d3d">大阪</text>
+<rect x="170" y="353" width="259.9" height="24" rx="4" fill="#2b6cb0"/>
+<text x="439.9" y="370" font-size="15" font-weight="700" fill="#1f2d3d">230</text>
+<text x="481.9" y="370" font-size="14" fill="#6b7280">早 190 · 上午 262 · 晚 237</text>
+<text x="158" y="403" text-anchor="end" font-size="15" fill="#1f2d3d">新加坡</text>
+<rect x="170" y="387" width="188.2" height="24" rx="4" fill="#1a7f37"/>
+<text x="368.2" y="404" font-size="15" font-weight="700" fill="#1f2d3d">166</text>
+<text x="410.2" y="404" font-size="14" fill="#6b7280">早 169 · 上午 164 · 晚 166</text>
+<text x="440" y="476" text-anchor="middle" font-size="13" fill="#8a94a3">ITDOG 全国约 280 个电信、联通、移动测试点，2026 年 12 月早上、上午、晚上各测一轮；绿色是这家运营商最快的机房。</text></svg>
